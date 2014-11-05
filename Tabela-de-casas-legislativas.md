@@ -1,5 +1,5 @@
-| Casa legislativa                                    | | |
-| ----------------------------------------------------|-|-|
+| Casa legislativa                                    | Formato | URL |
+| ----------------------------------------------------|---------|-----|
 | Assembleia Legislativa do Acre                      | | |
 | Assembleia Legislativa de Alagoas                   | | |
 | Assembleia Legislativa do Amapá                     | | |
@@ -26,3 +26,4 @@
 | Assembleia Legislativa de São Paulo                 | | |
 | Assembleia Legislativa de Sergipe                   | | |
 | Assembleia Legislativa do Tocantins                 | | |
+|                                                     | | |   
