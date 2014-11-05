@@ -1,5 +1,5 @@
-| Casa legislativa                                    | Formato | URL |
-| ----------------------------------------------------|---------|-----|
+| Casa legislativa                                    | Formato | URL | Já temos o coletor |
+| ----------------------------------------------------|---------|-----| ------------------ |
 | Assembleia Legislativa do Acre                      | | |
 | Assembleia Legislativa de Alagoas                   | | |
 | Assembleia Legislativa do Amapá                     | | |
