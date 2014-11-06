@@ -1,9 +1,10 @@
-| Casa legislativa                                    | Formato | URL | Já temos o coletor |
+| Casa legislativa                                    | Formato | Fornecedor | Já temos o coletor |
 | ----------------------------------------------------|---------|-----| ------------------ |
 | Assembleia Legislativa do Acre                      | | |
 | Assembleia Legislativa de Alagoas                   | | |
 | Assembleia Legislativa do Amapá                     | | |
 | Assembleia Legislativa do Amazonas                  | | |
+| [Assembleia Legislativa da Bahia](http://www.al.ba.gov.br/deputados/Prestacao-de-Contas.php) | HTML | Não | |
 | Assembleia Legislativa do Ceará                     | | |
 | Câmara Legislativa do Distrito Federal              | | |
 | Assembleia Legislativa do Espírito Santo            | | |
