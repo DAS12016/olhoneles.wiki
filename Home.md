@@ -1,4 +1,4 @@
-# Bem-vindo à wiki do projeto _____Olho Neles_____.
+# Bem-vindo à wiki do projeto Olho Neles.
 
 ## Contexto
 
