@@ -1,7 +1,4 @@
-
-
 ## Proposta do projeto
-
 
 * Criação de uma Stylesheet baseada na documentação oficial do Python (acessível através do link: https://www.python.org/dev/peps/pep-0008/);
 * Aplicação da Stylesheet que levará a refatorações em termos de:
@@ -38,8 +35,10 @@ Durante o desenvolvimento deste trabalho, serão buscados sinais para refatoraç
 
 Sprint | Data | Atividade
 -------|---------|----------
-0|29/03 a 04/04| Planejar o projeto
-1|05/04 a 11/04|Refatoração de acordo com a Stylesheet|
-2|12/04 a 18/04|Analisar
+0|29/03 a 04/04|Planejar o projeto|
+1|05/04 a 11/04|Preparar ambiente|
+2|12/04 a 18/04|Refatoração de acordo com a Stylesheet|
+3|19/04 a 25/04|Analisar |
+
 
 ## Ferramentas
