@@ -38,10 +38,13 @@ Sprint | Data | Atividade
 0|29/03 a 04/04|Planejar o projeto|
 1|05/04 a 11/04|Preparar ambiente|
 2|12/04 a 18/04|Refatoração de acordo com o PEP8|
+#|19/04||
 3|19/04 a 25/04|Decompor em funções atômicas e implementar testes unitários|
 4|26/04 a 02/05||
 5|03/05 a 09/05||
-#|31/04|Ponto de controle 1|
+#|05/05|Ponto de controle 3|
+#|24/05|Ponto de controle 4|
+#|14/06|Ponto de controle 5|
 
 
 ## Ferramentas
