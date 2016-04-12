@@ -45,7 +45,7 @@ Sprint | Data | Atividade
 #|05/05|Ponto de controle 3|
 #|24/05|Ponto de controle 4|
 #|14/06|Ponto de controle 5|
-6|10/05 a 16/05|Refatorar usando nomes significativos|
+6|10/05 a 16/05|Renomear usando nomes significativos|
 7|17/05 a 23/05||
 
 ## Ferramentas
