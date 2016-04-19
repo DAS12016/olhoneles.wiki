@@ -49,3 +49,9 @@ Sprint | Data | Atividade
 7|17/05 a 23/05|Renomear usando nomes significativos|
 
 ## Ferramentas
+
+* Flake8 
+* Linter
+* Atom
+* Github
+* Whatsapp
