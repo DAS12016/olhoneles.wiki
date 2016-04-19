@@ -40,12 +40,12 @@ Sprint | Data | Atividade
 2|12/04 a 18/04|Refatoração de acordo com o PEP8|
 #|19/04|Ponto de controle 2|
 3|19/04 a 25/04|Decompor em funções atômicas e implementar testes unitários|
-4|26/04 a 02/05||
-5|03/05 a 09/05||
+4|26/04 a 02/05|Decompor em funções atômicas e implementar testes unitários|
+5|03/05 a 09/05|Decompor em funções atômicas e implementar testes unitários|
 #|05/05|Ponto de controle 3|
 #|24/05|Ponto de controle 4|
 #|14/06|Ponto de controle 5|
 6|10/05 a 16/05|Renomear usando nomes significativos|
-7|17/05 a 23/05||
+7|17/05 a 23/05|Renomear usando nomes significativos|
 
 ## Ferramentas
