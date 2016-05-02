@@ -8,7 +8,7 @@ Este repositório se destina à aplicação de técnicas e conhecimentos adquiri
 
 Nome |Matrícula | @username
 --------|------------ | ------------
-    |   |BeatrizFerreira
+Beatriz Fereira  | 11/0058801  |BeatrizFerreira
      |   |HenriqueAugusto
    |   |
 Tainara Santos Reis | 10/0131280 | tainarareis
