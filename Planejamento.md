@@ -33,20 +33,20 @@ Durante o desenvolvimento deste trabalho, serão buscados sinais para refatoraç
 
 ## Cronograma
 
-Sprint | Data | Atividade
--------|---------|----------
-0|29/03 a 04/04|Planejar o projeto|
-1|05/04 a 11/04|Preparar ambiente|
-2|12/04 a 18/04|Refatoração de acordo com o PEP8|
-#|19/04|Ponto de controle 2|
-3|19/04 a 25/04|Decompor em funções atômicas e implementar testes unitários|
-4|26/04 a 02/05|Decompor em funções atômicas e implementar testes unitários|
-5|03/05 a 09/05|Decompor em funções atômicas e implementar testes unitários|
-#|05/05|Ponto de controle 3|
-6|10/05 a 16/05|Renomear usando nomes significativos|
-7|17/05 a 23/05|Renomear usando nomes significativos|
-#|24/05|Ponto de controle 4|
-#|14/06|Ponto de controle 5|
+Sprint | Data | Atividade | Status |
+-------|---------|---------- | -------- |
+0|29/03 a 04/04|Planejar o projeto| Pronto |
+1|05/04 a 11/04|Preparar ambiente| Pronto |
+2|12/04 a 18/04|Refatoração de acordo com o PEP8|  Pronto |
+#|19/04|Ponto de controle 2|  Pronto |
+3|19/04 a 25/04|Decompor em funções atômicas e implementar testes unitários| Pronto |
+4|26/04 a 02/05|Decompor em funções atômicas e implementar testes unitários| Pronto |
+5|03/05 a 09/05|Decompor em funções atômicas e implementar testes unitários| Em andamento |
+#|05/05|Ponto de controle 3| Em andamento |
+6|10/05 a 16/05|Renomear usando nomes significativos| Aguardando |
+7|17/05 a 23/05|Renomear usando nomes significativos| Aguardando |
+#|24/05|Ponto de controle 4| Aguardando |
+#|14/06|Ponto de controle 5| Aguardando |
 
 ## Ferramentas
 
