@@ -9,6 +9,5 @@ Este repositório se destina à aplicação de técnicas e conhecimentos adquiri
 Nome |Matrícula | @username
 --------|------------ | ------------
 Beatriz Ferreira  | 11/0058801  |BeatrizFerreira
-     |   |HenriqueAugusto
 Priscilla Gonçalves   | 11/0039106  | priscillagss
 Tainara Santos Reis | 10/0131280 | tainarareis
