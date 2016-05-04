@@ -10,5 +10,5 @@ Nome |Matrícula | @username
 --------|------------ | ------------
 Beatriz Fereira  | 11/0058801  |BeatrizFerreira
      |   |HenriqueAugusto
-   |   |
+Priscilla Gonalves   | 11/0039106  | priscillagss
 Tainara Santos Reis | 10/0131280 | tainarareis
